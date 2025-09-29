@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Site généré avec JavaScript</title>
+</head>
+<body>
+  <div id="app"></div> <!-- Ici JS va injecter le contenu -->
+
+  <script>
+    // Récupère le conteneur
+    const app = document.getElementById("app");
+
+    // Génère un header
+    const header = document.createElement("header");
+    header.innerHTML = `
+      <h1>Bienvenue sur mon site</h1>
+      <nav>
+        <a href="#home">Accueil</a> |
+        <a href="#about">À propos</a> |
+        <a href="#contact">Contact</a>
+      </nav>
+      <hr/>
+    `;
+    app.appendChild(header);
+
+    // Génère une section d'accueil
+    const home = document.createElement("section");
+    home.id = "home";
+    home.innerHTML = `
+      <h2>Accueil</h2>
+      <p>Ceci est une page générée par JavaScript.</p>
+    `;
+    app.appendChild(home);
+
+    // Génère une section "À propos"
+    const about = document.createElement("section");
+    about.id = "about";
+    about.innerHTML = `
+      <h2>À propos</h2>
+      <p>Tout ce contenu a été ajouté dynamiquement avec du code JS.</p>
+    `;
+    app.appendChild(about);
+
+    // Génère une section contact
+    const contact = document.createElement("section");
+    contact.id = "contact";
+    contact.innerHTML = `
+      <h2>Contact</h2>
+      <p>Écris-moi à <a href="mailto:test@example.com">test@example.com</a></p>
+    `;
+    app.appendChild(contact);
+  </script>
+</body>
+</html>
